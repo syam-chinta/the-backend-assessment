@@ -1,0 +1,552 @@
+{
+  "summary": {
+    "overall_accuracy": 83.55555555555556,
+    "total_emails": 50,
+    "perfect_emails": 18,
+    "field_accuracies": {
+      "product_line": {
+        "correct": 45,
+        "total": 50,
+        "accuracy": 90.0
+      },
+      "origin_port_code": {
+        "correct": 44,
+        "total": 50,
+        "accuracy": 88.0
+      },
+      "origin_port_name": {
+        "correct": 39,
+        "total": 50,
+        "accuracy": 78.0
+      },
+      "destination_port_code": {
+        "correct": 43,
+        "total": 50,
+        "accuracy": 86.0
+      },
+      "destination_port_name": {
+        "correct": 25,
+        "total": 50,
+        "accuracy": 50.0
+      },
+      "incoterm": {
+        "correct": 45,
+        "total": 50,
+        "accuracy": 90.0
+      },
+      "cargo_weight_kg": {
+        "correct": 41,
+        "total": 50,
+        "accuracy": 82.0
+      },
+      "cargo_cbm": {
+        "correct": 44,
+        "total": 50,
+        "accuracy": 88.0
+      },
+      "is_dangerous": {
+        "correct": 50,
+        "total": 50,
+        "accuracy": 100.0
+      }
+    }
+  },
+  "email_accuracies": {
+    "EMAIL_001": 88.88888888888889,
+    "EMAIL_002": 100.0,
+    "EMAIL_003": 88.88888888888889,
+    "EMAIL_004": 88.88888888888889,
+    "EMAIL_005": 100.0,
+    "EMAIL_006": 77.77777777777779,
+    "EMAIL_007": 77.77777777777779,
+    "EMAIL_008": 100.0,
+    "EMAIL_009": 100.0,
+    "EMAIL_010": 100.0,
+    "EMAIL_011": 66.66666666666666,
+    "EMAIL_012": 100.0,
+    "EMAIL_013": 66.66666666666666,
+    "EMAIL_014": 77.77777777777779,
+    "EMAIL_015": 77.77777777777779,
+    "EMAIL_016": 100.0,
+    "EMAIL_017": 88.88888888888889,
+    "EMAIL_018": 88.88888888888889,
+    "EMAIL_019": 100.0,
+    "EMAIL_020": 100.0,
+    "EMAIL_021": 100.0,
+    "EMAIL_022": 66.66666666666666,
+    "EMAIL_023": 66.66666666666666,
+    "EMAIL_024": 88.88888888888889,
+    "EMAIL_025": 77.77777777777779,
+    "EMAIL_026": 66.66666666666666,
+    "EMAIL_027": 88.88888888888889,
+    "EMAIL_028": 88.88888888888889,
+    "EMAIL_029": 100.0,
+    "EMAIL_030": 88.88888888888889,
+    "EMAIL_031": 88.88888888888889,
+    "EMAIL_032": 88.88888888888889,
+    "EMAIL_033": 100.0,
+    "EMAIL_034": 77.77777777777779,
+    "EMAIL_035": 77.77777777777779,
+    "EMAIL_036": 88.88888888888889,
+    "EMAIL_037": 100.0,
+    "EMAIL_038": 88.88888888888889,
+    "EMAIL_039": 88.88888888888889,
+    "EMAIL_040": 100.0,
+    "EMAIL_041": 100.0,
+    "EMAIL_042": 100.0,
+    "EMAIL_043": 77.77777777777779,
+    "EMAIL_044": 55.55555555555556,
+    "EMAIL_045": 100.0,
+    "EMAIL_046": 66.66666666666666,
+    "EMAIL_047": 100.0,
+    "EMAIL_048": 11.11111111111111,
+    "EMAIL_049": 22.22222222222222,
+    "EMAIL_050": 22.22222222222222
+  },
+  "errors": [
+    {
+      "email_id": "EMAIL_001",
+      "field": "origin_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_003",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_004",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai ICD"
+    },
+    {
+      "email_id": "EMAIL_006",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai ICD"
+    },
+    {
+      "email_id": "EMAIL_006",
+      "field": "incoterm",
+      "extracted": "FCA",
+      "expected": "FOB"
+    },
+    {
+      "email_id": "EMAIL_007",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai ICD / Bangalore ICD / Hyderabad ICD"
+    },
+    {
+      "email_id": "EMAIL_007",
+      "field": "cargo_weight_kg",
+      "extracted": null,
+      "expected": 850.0
+    },
+    {
+      "email_id": "EMAIL_011",
+      "field": "origin_port_code",
+      "extracted": null,
+      "expected": "JPUKB"
+    },
+    {
+      "email_id": "EMAIL_011",
+      "field": "origin_port_name",
+      "extracted": null,
+      "expected": "Japan"
+    },
+    {
+      "email_id": "EMAIL_011",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_013",
+      "field": "product_line",
+      "extracted": "pl_sea_export_lcl",
+      "expected": "pl_sea_import_lcl"
+    },
+    {
+      "email_id": "EMAIL_013",
+      "field": "origin_port_name",
+      "extracted": "Ambarli",
+      "expected": "Ambarli / Izmir"
+    },
+    {
+      "email_id": "EMAIL_013",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai ICD / Hyderabad ICD / Bangalore ICD"
+    },
+    {
+      "email_id": "EMAIL_014",
+      "field": "origin_port_name",
+      "extracted": "Tianjin / Xingang",
+      "expected": "Xingang"
+    },
+    {
+      "email_id": "EMAIL_014",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai ICD"
+    },
+    {
+      "email_id": "EMAIL_015",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai ICD / Hyderabad ICD / Bangalore ICD"
+    },
+    {
+      "email_id": "EMAIL_015",
+      "field": "cargo_weight_kg",
+      "extracted": null,
+      "expected": 750.0
+    },
+    {
+      "email_id": "EMAIL_017",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "ICD Bangalore"
+    },
+    {
+      "email_id": "EMAIL_018",
+      "field": "destination_port_code",
+      "extracted": "INMAA",
+      "expected": "KRPUS"
+    },
+    {
+      "email_id": "EMAIL_022",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_022",
+      "field": "cargo_weight_kg",
+      "extracted": 970.0,
+      "expected": 650.0
+    },
+    {
+      "email_id": "EMAIL_022",
+      "field": "cargo_cbm",
+      "extracted": 2.3,
+      "expected": 1.4
+    },
+    {
+      "email_id": "EMAIL_023",
+      "field": "origin_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_023",
+      "field": "destination_port_code",
+      "extracted": "THLCH",
+      "expected": "THBKK"
+    },
+    {
+      "email_id": "EMAIL_023",
+      "field": "destination_port_name",
+      "extracted": "Laem Chabang",
+      "expected": "Bangkok ICD"
+    },
+    {
+      "email_id": "EMAIL_024",
+      "field": "cargo_weight_kg",
+      "extracted": null,
+      "expected": 2400.0
+    },
+    {
+      "email_id": "EMAIL_025",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_025",
+      "field": "incoterm",
+      "extracted": "FOB",
+      "expected": "CIF"
+    },
+    {
+      "email_id": "EMAIL_026",
+      "field": "origin_port_name",
+      "extracted": "Tianjin / Xingang",
+      "expected": "Xingang / Tianjin"
+    },
+    {
+      "email_id": "EMAIL_026",
+      "field": "destination_port_name",
+      "extracted": "Chennai",
+      "expected": "Chennai ICD"
+    },
+    {
+      "email_id": "EMAIL_026",
+      "field": "cargo_cbm",
+      "extracted": null,
+      "expected": 1.0
+    },
+    {
+      "email_id": "EMAIL_027",
+      "field": "destination_port_code",
+      "extracted": "INMAA",
+      "expected": "INBLR"
+    },
+    {
+      "email_id": "EMAIL_028",
+      "field": "destination_port_code",
+      "extracted": "INBLR",
+      "expected": "INMAA"
+    },
+    {
+      "email_id": "EMAIL_030",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_031",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_032",
+      "field": "cargo_weight_kg",
+      "extracted": null,
+      "expected": 750.0
+    },
+    {
+      "email_id": "EMAIL_034",
+      "field": "cargo_weight_kg",
+      "extracted": null,
+      "expected": 1500.0
+    },
+    {
+      "email_id": "EMAIL_034",
+      "field": "cargo_cbm",
+      "extracted": null,
+      "expected": 1.5
+    },
+    {
+      "email_id": "EMAIL_035",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai ICD"
+    },
+    {
+      "email_id": "EMAIL_035",
+      "field": "cargo_weight_kg",
+      "extracted": 0.09,
+      "expected": 229.4
+    },
+    {
+      "email_id": "EMAIL_036",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai ICD"
+    },
+    {
+      "email_id": "EMAIL_038",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_039",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_043",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai ICD / Hyderabad ICD / Bangalore ICD"
+    },
+    {
+      "email_id": "EMAIL_043",
+      "field": "cargo_weight_kg",
+      "extracted": null,
+      "expected": 850.0
+    },
+    {
+      "email_id": "EMAIL_044",
+      "field": "product_line",
+      "extracted": "pl_sea_export_lcl",
+      "expected": "pl_sea_import_lcl"
+    },
+    {
+      "email_id": "EMAIL_044",
+      "field": "origin_port_code",
+      "extracted": null,
+      "expected": "CNSZX"
+    },
+    {
+      "email_id": "EMAIL_044",
+      "field": "origin_port_name",
+      "extracted": null,
+      "expected": "Shenzhen / Guangzhou"
+    },
+    {
+      "email_id": "EMAIL_044",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_046",
+      "field": "origin_port_code",
+      "extracted": "MYKUL",
+      "expected": "MYPKG"
+    },
+    {
+      "email_id": "EMAIL_046",
+      "field": "origin_port_name",
+      "extracted": null,
+      "expected": "Port Klang"
+    },
+    {
+      "email_id": "EMAIL_046",
+      "field": "destination_port_name",
+      "extracted": "Bangalore ICD",
+      "expected": "Chennai ICD"
+    },
+    {
+      "email_id": "EMAIL_048",
+      "field": "product_line",
+      "extracted": null,
+      "expected": "pl_sea_import_lcl"
+    },
+    {
+      "email_id": "EMAIL_048",
+      "field": "origin_port_code",
+      "extracted": null,
+      "expected": "THLCH"
+    },
+    {
+      "email_id": "EMAIL_048",
+      "field": "origin_port_name",
+      "extracted": null,
+      "expected": "Laem Chabang"
+    },
+    {
+      "email_id": "EMAIL_048",
+      "field": "destination_port_code",
+      "extracted": null,
+      "expected": "INMAA"
+    },
+    {
+      "email_id": "EMAIL_048",
+      "field": "destination_port_name",
+      "extracted": null,
+      "expected": "Chennai"
+    },
+    {
+      "email_id": "EMAIL_048",
+      "field": "incoterm",
+      "extracted": null,
+      "expected": "FOB"
+    },
+    {
+      "email_id": "EMAIL_048",
+      "field": "cargo_weight_kg",
+      "extracted": null,
+      "expected": 600.0
+    },
+    {
+      "email_id": "EMAIL_048",
+      "field": "cargo_cbm",
+      "extracted": null,
+      "expected": 1.5
+    },
+    {
+      "email_id": "EMAIL_049",
+      "field": "product_line",
+      "extracted": null,
+      "expected": "pl_sea_import_lcl"
+    },
+    {
+      "email_id": "EMAIL_049",
+      "field": "origin_port_code",
+      "extracted": null,
+      "expected": "TRAMR"
+    },
+    {
+      "email_id": "EMAIL_049",
+      "field": "origin_port_name",
+      "extracted": null,
+      "expected": "Ambarli"
+    },
+    {
+      "email_id": "EMAIL_049",
+      "field": "destination_port_code",
+      "extracted": null,
+      "expected": "INBLR"
+    },
+    {
+      "email_id": "EMAIL_049",
+      "field": "destination_port_name",
+      "extracted": null,
+      "expected": "Bangalore ICD"
+    },
+    {
+      "email_id": "EMAIL_049",
+      "field": "incoterm",
+      "extracted": null,
+      "expected": "FOB"
+    },
+    {
+      "email_id": "EMAIL_049",
+      "field": "cargo_cbm",
+      "extracted": null,
+      "expected": 2.54
+    },
+    {
+      "email_id": "EMAIL_050",
+      "field": "product_line",
+      "extracted": null,
+      "expected": "pl_sea_import_lcl"
+    },
+    {
+      "email_id": "EMAIL_050",
+      "field": "origin_port_code",
+      "extracted": null,
+      "expected": "KRPUS"
+    },
+    {
+      "email_id": "EMAIL_050",
+      "field": "origin_port_name",
+      "extracted": null,
+      "expected": "Busan"
+    },
+    {
+      "email_id": "EMAIL_050",
+      "field": "destination_port_code",
+      "extracted": null,
+      "expected": "INMAA"
+    },
+    {
+      "email_id": "EMAIL_050",
+      "field": "destination_port_name",
+      "extracted": null,
+      "expected": "India (Chennai)"
+    },
+    {
+      "email_id": "EMAIL_050",
+      "field": "incoterm",
+      "extracted": null,
+      "expected": "FOB"
+    },
+    {
+      "email_id": "EMAIL_050",
+      "field": "cargo_cbm",
+      "extracted": null,
+      "expected": 4.0
+    }
+  ]
+}
